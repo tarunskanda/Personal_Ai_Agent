@@ -1,0 +1,15 @@
+mcp[cli]
+python-dotenv
+google-genai
+langchain
+langchain-core
+langchain-mcp-adapters
+langchain-google-genai
+google-generativeai
+langgraph
+pytz
+requests
+pint
+pywin32
+pillow
+wikipedia
